@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-box">
+        <h1>Hangman Game</h1>
+        <img src="costume2.svg" id="myImage"> 
+
+        <h2 id="wordDisplay">-------</h2>
+
+        <h3 id="hintLabel">Hint: ???</h3>
+
+        <input type="text" id="letterInput" maxlength="1" placeholder="Enter Letter">
+
+        <br><br>
+        <button id="checkBtn">Check</button>
+        <button id="hintBtn">Hint</button>
+        <button id="resetBtn">Restart</button>
+
+        <p id="message">Wrong/Right</p>
+        <p>Wrong attempts <span id="wrongCount">0</span>/6</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
